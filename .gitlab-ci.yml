@@ -1,9 +1,9 @@
 include:
   - project: tools/shared-pipelines
-    ref: v8.1.6
+    ref: v8.2.2
     file: /base/base.yaml
   - project: tools/shared-pipelines
-    ref: v8.1.6
+    ref: v8.2.2
     file: /dart/dart.yaml
 
 # Prepare
